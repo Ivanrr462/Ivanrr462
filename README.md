@@ -1,9 +1,8 @@
-# 👨‍💻 Iván Ríos - Web Application Developer
+# 👨‍💻 Iván Ríos - Full Stack Developer
 
-Backend‑focused developer passionate about PHP and Laravel, currently studying Web Application Development. Strong foundation in Computer Network Systems Administration. Always learning, improving my skills and learning new technologies.
+Full Stack Developer who loves creating cool stuff and solving real problems. I have experience building modern web applications and a strong foundation in Networked Computer Systems Administration. I enjoy exploring new technologies, creating efficient solutions, and continuously improving my workflow.
 
 📍 **Location:** Spain <br>
-🌐 **Portfolio:** [ivanrios.vercel.app](https://ivanrios.vercel.app/) <br>
 🎯 **Goals**: To be a BackEnd Developer
 
 ---
