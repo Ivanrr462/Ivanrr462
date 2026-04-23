@@ -2,8 +2,9 @@
 
 Full Stack Developer who loves creating cool stuff and solving real problems. I have experience building modern web applications and a strong foundation in Networked Computer Systems Administration. I enjoy exploring new technologies, creating efficient solutions, and continuously improving my workflow.
 
-📍 **Location:** Spain <br>
-🎯 **Goals**: To be a BackEnd Developer
+* 📍 **Location:** Spain
+* 📩 **Email:** : ivan.rios1712@gmail.com
+* 💼 **LinkedIn:** [in/ivanriosdev](https://linkedin.com/in/ivanriosdev)
 
 ---
 
@@ -21,7 +22,6 @@ Full Stack Developer who loves creating cool stuff and solving real problems. I 
   <img src="https://img.shields.io/badge/Php-%23777BB4.svg?logo=php&logoColor=white">
   <img src="https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white">
   <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3670A0?logo=python&logoColor=ffdd54">
 </span>
 
 ### 💾 Databases
