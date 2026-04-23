@@ -52,7 +52,7 @@ Full Stack Developer who loves creating cool stuff and solving real problems. I 
 
 ---
 
-## 📫 Conect with me
+## <img src="imagenes/gifsocial.gif" width ="35"> Conect with me
 
 <div align="center">
 <a href="https://linkedin.com/in/ivanriosdev">
