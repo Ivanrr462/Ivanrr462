@@ -58,7 +58,6 @@ Full Stack Developer with a background in Systems Administration. I build web ap
 
 | Project | Description | Stack |
 |---|---|---|
-| **[PhotoBridge](https://github.com/Ivanrr462/PhotoBridge)** · [website](https://photobridge-three.vercel.app/) | Your photos, from phone to computer in seconds. Scan a QR code, pick your photos and you're done. No cables, no accounts and nothing uploaded to the internet: everything travels over your home Wi-Fi. | Python, JavaScript |
+| **[PhotoBridge](https://github.com/Ivanrr462/PhotoBridge)** · [website](https://photobridge.es/) | Your photos, from phone to computer in seconds. Scan a QR code, pick your photos and you're done. No cables, no accounts and nothing uploaded to the internet: everything travels over your home Wi-Fi. | Python, JavaScript |
 | **[TechUniverse](https://github.com/Ivanrr462/TechUniverse)** · [live](https://tech-universe1.vercel.app/) | Full-stack e-commerce for tech products: a Laravel REST API with token authentication (Sanctum), role-based access control, OpenAPI docs and PHPUnit tests, and a React + TypeScript SPA with cart, wishlist and local caching. | Laravel, React, TypeScript, Tailwind CSS |
 | **[SkyLink](https://github.com/Ivanrr462/SkyLink)** | SPA for a fictional airline that lets users sign up, search for flights and make bookings. | JavaScript, Strapi, Docker |
-| **[FlickPick](https://github.com/Ivanrr462/FlickPick)** | Online video rental platform, final project of the ASIR degree. | PHP, JavaScript, MySQL, Docker |
